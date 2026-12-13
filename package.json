@@ -1,0 +1,15 @@
+{
+  "name": "tracklight",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser extension that shows trackers, third parties, security headers and cookie hygiene for every page.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "build": "node scripts/build.mjs",
+    "preview": "python -m http.server 5185"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
